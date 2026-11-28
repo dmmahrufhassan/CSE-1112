@@ -5,13 +5,13 @@ Welcome to my programming practice repository!
 
 ## Student Information
 
-- **Name:**
-- **Student ID:**
-- **Section:**
+- **Name:D. M. Mahruf Hassan**
+- **Student ID:0112620010**
+- **Section:O**
 - **Course:** CSE 1112
 - **Course Title:** Structured Programming Language Laboratory
-- **Trimester:**
-- **Instructor:**
+- **Trimester:Fall**
+- **Instructor:Hamudi Hasan Sonet**
 
 ## About This Repository
 
